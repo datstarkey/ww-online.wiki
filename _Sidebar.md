@@ -8,7 +8,7 @@
 **Guides**
 - [Game patches](Game-Patches)
 - [Softlocks and warping](Softlocks-and-Warping)
-- [Self-hosting](Self-Hosting)
+- [Self-hosting (optional)](Self-Hosting)
 
 **Help**
 - [Troubleshooting](Troubleshooting)

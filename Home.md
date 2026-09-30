@@ -16,7 +16,7 @@
 
 - **[Game patches](Game-Patches)**: the optional extras (skip the intro, instant text, Swift Sail, crash fixes...) and which ones everyone in a room should match.
 - **[Softlocks and warping](Softlocks-and-Warping)**: stuck after another player moved the story on? Warp to them.
-- **[Self-hosting](Self-Hosting)**: run a dedicated server (Docker, a VPS, a Raspberry Pi) so the room is always up.
+- **[Self-hosting](Self-Hosting)**: optional. A dedicated server (Docker, a VPS, a Raspberry Pi) keeps a room up without the host. You don't need one when your friends can reach your PC.
 - **[Troubleshooting](Troubleshooting)**: black screens, connection problems, missing players, and how to report a bug.
 - **[Known limitations](Known-Limitations)**: what doesn't work yet.
 
